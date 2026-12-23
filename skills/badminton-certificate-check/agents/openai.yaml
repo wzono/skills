@@ -1,0 +1,4 @@
+interface:
+  display_name: "羽毛球等级证与公开赛绩"
+  short_description: "按姓名或名单查询羽毛球等级证、比赛成绩和比分，核对同名候选并附来源"
+  default_prompt: "请用 $badminton-certificate-check 查询这份名单的羽毛球运动员等级证和公开比赛成绩，逐人列出依据并附来源。"
